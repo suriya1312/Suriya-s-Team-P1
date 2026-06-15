@@ -1,0 +1,6 @@
+{
+  "name": "Natchathiram",
+  "description": "Tamil Star Birthday & Personal Life Reminder App. Track and convert Gregorian dates to Tamil Nakshatras, schedule recurring star birthdays, group family contacts, and manage document expirations offline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
